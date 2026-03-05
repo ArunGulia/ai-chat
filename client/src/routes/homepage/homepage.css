@@ -1,0 +1,119 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.homepage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.centre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+}
+
+/* Animated Gradient Text */
+h1 {
+  font-size: 128px;
+  background: linear-gradient(270deg, #217bfe, #e55571, #217bfe);
+  background-size: 300% 300%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: gradientMove 6s ease infinite;
+  margin: 0;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+h2 {
+  font-weight: 400;
+  max-width: 70%;
+  margin: 0 auto;
+  text-align: center;
+  color: #333;
+}
+
+/* Style the Link wrapper */
+.homepage a {
+  text-decoration: none;
+}
+
+button {
+  padding: 15px 30px;
+  background-color: #217bfe;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: white;
+  color: #217b
+}
+
+/* ====== Responsive Adjustments ====== */
+
+/* Large tablets / small laptops */
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 96px;
+  }
+  h2 {
+    max-width: 80%;
+    font-size: 1.1rem;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 72px;
+  }
+  h2 {
+    font-size: 1rem;
+  }
+  button {
+    padding: 12px 24px;
+    font-size: 15px;
+  }
+}
+
+
+/* Mobile devices */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 48px;
+  }
+  h2 {
+    font-size: 0.9rem;
+    max-width: 90%;
+  }
+  button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
